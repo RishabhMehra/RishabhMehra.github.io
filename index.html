@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected work in inference optimization, distributed model serving, and applied NLP.">
+  <title>Rishabh Mehra | Senior Machine Learning Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Rishabh Mehra</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div>
+        <p class="name">Rishabh Mehra</p>
+        <h1 id="intro">I build machine learning systems <span>that run efficiently.</span></h1>
+        <p class="lead">I’m a Senior Machine Learning Engineer at IDfy. I work on inference optimization, distributed model serving, and evaluation across GPUs, CPUs, and edge devices.</p>
+        <div class="actions">
+          <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#experience">View experience</a>
+        </div>
+      </div>
+      <figure class="flow">
+        <figcaption>From request to result</figcaption>
+        <ol role="list">
+          <li><strong>Group requests</strong><span>Fit work into a token budget</span></li>
+          <li><strong>Run inference</strong><span>Serve on GPU, CPU, or at the edge</span></li>
+          <li><strong>Evaluate outputs</strong><span>Check quality and performance before rollout</span></li>
+        </ol>
+      </figure>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected work</h2>
+      <div class="cards">
+        <article class="card feature">
+          <div class="feature-copy">
+            <p class="category">IDfy · Inference optimization</p>
+            <h3>Faster NER inference on GPUs and practical serving on CPUs</h3>
+            <p>Token-budget batching and request-level caching for GPU workloads, plus an OpenVINO and INT8 integration for CPU serving.</p>
+            <a class="text-link" href="case-studies/inference.html">Read the inference case study <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="metrics">
+            <div class="metric"><dt>47%</dt><dd>lower end-to-end NER processing time in an NVIDIA L4 benchmark</dd></div>
+            <div class="metric"><dt>≈4×</dt><dd>smaller model artifacts for CPU serving, with comparable validation F1</dd></div>
+          </dl>
+        </article>
+        <article class="card">
+          <p class="category">IDfy · Distributed systems</p>
+          <h3>Keeping live inference moving after a large cancellation</h3>
+          <p>Workload isolation and recovery for text, image, and document classification across services.</p>
+          <a class="text-link" href="case-studies/orchestration.html">Read the orchestration case study <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card">
+          <p class="category">ContractPod.ai · Legal NLP</p>
+          <h3>Search and question answering for legal documents</h3>
+          <p>A retrieval pipeline with query rewriting, metadata filtering, and reranking, plus a separate LegalBERT classifier.</p>
+          <a class="text-link" href="case-studies/legal-search.html">Read the legal search case study <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-heading"><h3>IDfy</h3><span>Mar 2025–present</span></div>
+          <p><strong>Senior Machine Learning Engineer.</strong> Inference serving, orchestration, model evaluation, release coordination, and mentoring. Contributed to a CPU-only edge classification prototype covering 17 file formats.</p>
+        </article>
+        <article class="job">
+          <div class="job-heading"><h3>ContractPod.ai</h3><span>Jul 2023–Mar 2025</span></div>
+          <p><strong>Data Scientist.</strong> Legal-document retrieval and question answering, clause classification, and collaboration with clients and engineers.</p>
+        </article>
+        <article class="job">
+          <div class="job-heading"><h3>i3Systems.ai</h3><span>Mar 2022–May 2023</span></div>
+          <p><strong>Data Scientist.</strong> Financial document extraction, including bank statements and motor invoices.</p>
+        </article>
+        <article class="job">
+          <div class="job-heading"><h3>LTIMindtree</h3><span>Aug 2019–Mar 2022</span></div>
+          <p><strong>Data Scientist.</strong> Wafer-sensor quality modeling and computer vision applications.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <div class="detail">
+        <p class="category">Master’s research · COLIEE 2023–2025</p>
+        <h3>Legal case retrieval</h3>
+        <p>I compared lexical, transformer-based, hybrid, and proposition-based retrieval methods. I built a reranker using semantic and document-level features and examined errors involving citations and long documents.</p>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <div class="detail">
+        <p>I work across models and the systems that serve them. I’m interested in what happens when a model needs to run on different hardware, share capacity with other workloads, or meet a quality target before release.</p>
+        <h3>Education</h3>
+        <p>Master’s in Data Science, Liverpool John Moores University<br>
+        PGDM in Data Science (NLP), IIIT Bangalore<br>
+        B.E. in Information Technology, Vidyalankar Institute of Technology</p>
+        <h3>Public projects</h3>
+        <p><a href="https://github.com/RishabhMehra/QA_bot">Question answering over PDFs</a> · <a href="https://github.com/RishabhMehra/mumbaihacks2024">MumbaiHacks inventory project</a></p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap split">
+        <h2 id="contact-heading">Get in touch</h2>
+        <div>
+          <p>Reach out about ML infrastructure, model serving, or applied AI work.</p>
+          <div class="actions">
+            <a class="button" href="mailto:rishabhmehra5@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/RishabhMehra">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://linkedin.com/in/rishabhmehra0512">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Rishabh Mehra</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
