@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two serving paths for named entity recognition, with separate performance and quality checks for each.">
+  <title>Faster NER inference on GPUs and practical serving on CPUs | Rishabh Mehra</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">Rishabh Mehra</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap article-hero">
+      <a class="text-link" href="../index.html#work">← Selected work</a>
+      <p class="category">IDfy · Inference optimization</p>
+      <h1>Faster NER inference on GPUs and practical serving on CPUs</h1>
+      <p class="lead">Two serving paths for named entity recognition, with separate performance and quality checks for each.</p>
+    </div>
+    <div class="wrap article-grid">
+      <article class="article">
+        <section><h2>The problem</h2><p>Named entity recognition (NER) workloads vary in length. A fixed request count can group batches with very different amounts of work. A separate CPU path also needed model artifacts that could be deployed and evaluated on that hardware.</p></section>
+        <section><h2>My contribution</h2><p>I contributed to token-budget batching and request-level caching for the GPU path. The batching policy based each group on its token budget, and caching reduced repeated work within a request.</p><p>For CPU serving, I integrated OpenVINO and INT8 model artifacts. The CPU work was evaluated through artifact size and validation F1.</p></section>
+        <section><h2>What we measured</h2><p>On a 238 MB benchmark using an NVIDIA L4, end-to-end NER processing time fell 47% and secondary filtering ran 5.2× faster. The CPU integration produced artifacts approximately one-quarter the size, with comparable F1 on validation benchmarks.</p></section>
+      </article>
+      <aside class="article-aside" aria-label="Workflow and results">
+        <figure class="flow">
+        <figcaption>GPU serving path</figcaption>
+        <ol role="list">
+          <li><strong>Incoming text</strong><span>NER requests of varying lengths</span></li>
+          <li><strong>Batch within a token budget</strong><span>Group requests by estimated work</span></li>
+          <li><strong>Run batched inference</strong><span>Reuse request-level work where possible</span></li>
+        </ol>
+      </figure>
+        <dl class="metrics">
+          <div class="metric"><dt>47%</dt><dd>lower end-to-end NER processing time on a 238 MB NVIDIA L4 benchmark</dd></div>
+          <div class="metric"><dt>5.2×</dt><dd>faster secondary filtering in the same benchmark</dd></div>
+          <div class="metric"><dt>≈4×</dt><dd>smaller CPU model artifacts, with comparable F1 on validation benchmarks</dd></div>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap case-nav" aria-label="Case studies">
+      <a href="../index.html#work">All case studies</a>
+      <a class="text-link" href="orchestration.html">Next case study · orchestration <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Rishabh Mehra</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
